@@ -215,7 +215,7 @@
             </div>
         </section>
 
-        <!-- Contact Section -->
+       <!-- Contact Section -->
         <section id="contact" class="py-20 min-h-screen flex items-center">
             <div class="max-w-3xl mx-auto text-center w-full">
                 <h2 class="text-4xl font-bold section-title mb-8 mx-auto">Get in Touch</h2>
@@ -224,15 +224,16 @@
                 </p>
                 <div class="flex flex-col md:flex-row justify-center gap-8">
                     <!-- Contact Form -->
-                    <form action="#" class="w-full md:w-1/2 p-6 bg-gray-800 rounded-lg shadow-lg">
+                    <!-- Updated with Formspree attributes -->
+                    <form action="https://formspree.io/f/mrblwwky" method="POST" class="w-full md:w-1/2 p-6 bg-gray-800 rounded-lg shadow-lg">
                         <div class="mb-4">
-                            <input type="text" placeholder="Your Name" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required>
+                            <input type="text" placeholder="Your Name" name="name" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required>
                         </div>
                         <div class="mb-4">
-                            <input type="email" placeholder="Your Email" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required>
+                            <input type="email" placeholder="Your Email" name="_replyto" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required>
                         </div>
                         <div class="mb-4">
-                            <textarea placeholder="Your Message" rows="4" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required></textarea>
+                            <textarea placeholder="Your Message" rows="4" name="message" class="w-full bg-gray-700 text-white p-3 rounded-md focus:ring-2 focus:ring-sky-400 focus:outline-none" required></textarea>
                         </div>
                         <button type="submit" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 rounded-md transition duration-300">Send Message</button>
                     </form>
